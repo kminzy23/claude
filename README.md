@@ -2,7 +2,7 @@
 
 영상 파일 1개를 업로드하면 **7단계 파이프라인**이 자동으로 실행되어, 자막(원본·교정)·장면별 분석·무음 구간을 추출하고 웹에서 바로 확인·재생할 수 있는 애플리케이션입니다.
 
-![분석 결과 화면](docs/screenshot-result.png)
+![분석 결과 화면](docs/screenshot-result.png?v=2)
 
 ## 파이프라인 (7단계)
 
@@ -26,7 +26,7 @@
 - **영상 재생**: 썸네일을 클릭하면 해당 장면 시작 지점부터 영상 재생
 - **다운로드**: `original.srt` · `corrected.srt` · `metadata.json` · `audio.mp3`
 
-![업로드 / 설정 화면](docs/screenshot-home.png)
+![업로드 / 설정 화면](docs/screenshot-home.png?v=2)
 
 ## 실행 방법
 
